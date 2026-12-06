@@ -37,21 +37,28 @@ Early detection of livestock illnesses helps reduce herd mortality and prevent o
    cd Project_Group_11
 
 2. **Create and activate a virtual environment**
-   python -m venv workenv
-   # On Windows (PowerShell):
-   workenv\Scripts\Activate.ps1
-   # On macOS/Linux:
-   source workenv/bin/activate
+   
+   `python -m venv workenv`
+
+   On Windows (PowerShell): `workenv\Scripts\Activate.ps1`
+
+   On macOS/Linux: `source workenv/bin/activate`
+   
 
 3. **Install dependencies**
-   pip install -r requirements.txt
+
+   `pip install -r requirements.txt`
+
 
 4. Launch the Streamlit app
-   streamlit run app.py
+
+   `streamlit run app.py`
 
 
 **Author & Contributors**
+
 • Olawale Odubanjo (@OlarBanks)
+
 • TechCrush AI & ML Cohort — Group 11
 
 _Disclaimer: Decision-support tool for farmers and field workers. Always confirm diagnoses and treatments with a licensed veterinarian._
