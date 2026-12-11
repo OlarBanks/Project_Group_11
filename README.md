@@ -1,4 +1,4 @@
-# Livestock Disease Prediction & Clinical Triage Assessment
+# Livestock Disease Prediction & Risk Triage Assessment
 
 **Live App:** https://livestock-disease-predictor.streamlit.app
 
